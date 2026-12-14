@@ -1,0 +1,8 @@
+{
+  "name": "WebView",
+  "description": "A modern, lightweight Android web browser with custom user-agents, instant search, and site data management",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
